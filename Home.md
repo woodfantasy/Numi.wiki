@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/AppIcon_Large.jpg" width="120" alt="Numi App Icon">
+  <img src="/AppIcon_Large.jpg" width="120" alt="Numi App Icon">
 </p>
 
 <h1 align="center">Numi: Your Digital Spirit</h1>
