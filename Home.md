@@ -85,7 +85,7 @@ Check your bond status in the "Inner World" dashboard. See your sync rate, how m
 ## 📮 Contact & Support
 Found a bug? Or just want to say hi?
 * **Email:** woodfantasy@gmail.com
-* **Privacy Policy:** [Read Here](Privacy-Policy)
+* **Privacy Policy:** [Read Here](Privacy%E2%80%90Policy)
 
 ---
 
