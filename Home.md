@@ -55,7 +55,7 @@ Feeding Numi is a ritual, not a chore.
 Drag a donut to boost energy, or share a cup of hot tea to calm down. Enjoy the ASMR-like tactile interactions and watch Numi smile.
 
 <p align="center">
-  <img src="docs/images/screenshot_feed.jpg" width="300" alt="Feeding Numi">
+  <img src="https://github.com/woodfantasy/Numi/blob/main/screenshot_feed.jpg" width="300" alt="Feeding Numi">
 </p>
 
 ### 🪟 A Living Widget
