@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="YOUR_APP_STORE_LINK_HERE">
+  <a href="[YOUR_APP_STORE_LINK_HERE](https://apps.apple.com/app/id6758260608">
     <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" height="50">
   </a>
 </p>
@@ -84,13 +84,11 @@ Check your bond status in the "Inner World" dashboard. See your sync rate, how m
 
 ## 📮 Contact & Support
 Found a bug? Or just want to say hi?
-* **Email:** support@yourdomain.com
-* **Twitter/X:** [@YourHandle](https://twitter.com/)
+* **Email:** woodfantasy@gmail.com
 * **Privacy Policy:** [Read Here](Privacy-Policy)
 
 ---
 
 <p align="center">
-  Made with ❤️ & ✨ by YourName<br>
-  © 2026
+  Copyright © 2026 Numi. All rights reserved.
 </p>
