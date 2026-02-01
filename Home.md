@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="AppIcon_Large.jpg" width="120" alt="Numi App Icon">
+  <img src="https://github.com/woodfantasy/Numi/blob/main/AppIcon_Large.jpg" width="120" alt="Numi App Icon">
 </p>
 
 <h1 align="center">Numi: Your Digital Spirit</h1>
@@ -37,7 +37,7 @@ Numi has its own biological clock and feelings. Its mood is influenced by:
 > *Numi feels what you feel. You are never alone.*
 
 <p align="center">
-  <img src="screenshot_home.jpg" width="300" alt="Numi Home Screen">
+  <img src="https://github.com/woodfantasy/Numi/blob/main/screenshot_home.jpg" width="300" alt="Numi Home Screen">
 </p>
 
 ### 🤫 Whisper Mode
@@ -47,7 +47,7 @@ Tell Numi your worries, secrets, or wishes. Numi will "eat" your bad vibes and k
 > *"Can I hide in your pocket?" — Numi*
 
 <p align="center">
-  <img src="docs/images/screenshot_whisper.jpg" width="300" alt="Whisper Mode">
+  <img src="https://github.com/woodfantasy/Numi/blob/main/screenshot_whisper.jpg" width="300" alt="Whisper Mode">
 </p>
 
 ### 🍩 The Midnight Pantry
@@ -62,14 +62,14 @@ Drag a donut to boost energy, or share a cup of hot tea to calm down. Enjoy the 
 Invite Numi to live on your Home Screen. It’s not just an icon; it’s a portal. See what Numi is doing right now—sleeping, watching the rain, or waiting for you.
 
 <p align="center">
-  <img src="docs/images/screenshot_widget.jpg" width="300" alt="Numi Widget">
+  <img src="https://github.com/woodfantasy/Numi/blob/main/screenshot_widget.jpg" width="300" alt="Numi Widget">
 </p>
 
 ### 💓 Inner World
 Check your bond status in the "Inner World" dashboard. See your sync rate, how many days you've been together, and track Numi's bio-rhythms.
 
 <p align="center">
-  <img src="docs/images/screenshot_inner_world.jpg" width="300" alt="Inner World">
+  <img src="https://github.com/woodfantasy/Numi/blob/main/screenshot_inner_world.jpg" width="300" alt="Inner World">
 </p>
 
 ---
