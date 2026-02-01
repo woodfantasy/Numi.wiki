@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="/AppIcon_Large.jpg" width="120" alt="Numi App Icon">
+  <img src="AppIcon_Large.jpg" width="120" alt="Numi App Icon">
 </p>
 
 <h1 align="center">Numi: Your Digital Spirit</h1>
@@ -37,7 +37,7 @@ Numi has its own biological clock and feelings. Its mood is influenced by:
 > *Numi feels what you feel. You are never alone.*
 
 <p align="center">
-  <img src="docs/images/screenshot_home.jpg" width="300" alt="Numi Home Screen">
+  <img src="screenshot_home.jpg" width="300" alt="Numi Home Screen">
 </p>
 
 ### 🤫 Whisper Mode
